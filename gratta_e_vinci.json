@@ -1,8 +1,8 @@
 {
   "versione": 1,
   "fonte": "https://www.adm.gov.it/portale/monopoli/giochi/lotterie/lotterie_istantanee/lot_ist_attive",
-  "controllato_il": "2026-12-02T10:46:33Z",
-  "cambiato_il": "2026-12-02T10:46:33Z",
+  "controllato_il": "2026-12-03T03:46:10Z",
+  "cambiato_il": "2026-12-03T03:46:10Z",
   "giochi": [
     {
       "nome": "Fortuna in tasca",
@@ -83,6 +83,14 @@
       "prezzo": 200,
       "codici": [
         "3118"
+      ]
+    },
+    {
+      "nome": "2026",
+      "pagina": "https://www.adm.gov.it/portale/web/guest/-/2026",
+      "prezzo": 300,
+      "codici": [
+        "3111"
       ]
     },
     {
