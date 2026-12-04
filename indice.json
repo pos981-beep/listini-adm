@@ -1,7 +1,7 @@
 {
   "versione": 1,
   "fonte": "https://www.adm.gov.it/portale/monopoli/tabacchi/prezzi/prezzi_pubblico",
-  "controllato_il": "2026-12-04T05:08:59Z",
+  "controllato_il": "2026-12-04T20:42:50Z",
   "listini": [
     {
       "nome": "altri_tabacchi",
@@ -33,11 +33,11 @@
     {
       "nome": "sigarette",
       "etichetta": "Sigarette",
-      "origine": "https://www.adm.gov.it/portale/documents/20182/1106899/3.1-LIST+SIGARETTE+%281%29.pdf/85acc3ff-eebf-c76f-ad2f-62b94e05a201?t=1795679991585",
+      "origine": "https://www.adm.gov.it/portale/documents/20182/1106899/2.1-LIST+SIGARETTE.pdf/85acc3ff-eebf-c76f-ad2f-62b94e05a201?t=1796368204408",
       "file": "pdf/sigarette.pdf",
-      "sha256": "0383e2a3beccbbed4c6d6b4d5a7201adc023a2981421be34068fec6a58a53f2d",
-      "byte": 243718,
-      "cambiato_il": "2026-11-26T13:50:03Z"
+      "sha256": "579762a169c4914c8c17eaf4d76cf54de7c29a09e7abff23bab36ad77b90443c",
+      "byte": 250116,
+      "cambiato_il": "2026-12-04T20:42:50Z"
     },
     {
       "nome": "sigaretti",
@@ -51,11 +51,11 @@
     {
       "nome": "sigari",
       "etichetta": "Sigari",
-      "origine": "https://www.adm.gov.it/portale/documents/20182/1106899/3.2+LIST+SIGARI.pdf/7f9e21b4-cc67-5c11-91af-e62f4a086f2e?t=1795680034348",
+      "origine": "https://www.adm.gov.it/portale/documents/20182/1106899/2.2+LIST+SIGARI.pdf/7f9e21b4-cc67-5c11-91af-e62f4a086f2e?t=1796368139237",
       "file": "pdf/sigari.pdf",
-      "sha256": "a81be63176d948431b295408ad7a92d5142a99294b126e90ff4c2280c780077e",
-      "byte": 1583686,
-      "cambiato_il": "2026-11-26T13:50:03Z"
+      "sha256": "c9f323673fcc25fbd5a9754dd53cc73a0fe3938d8767ac9c2a3fa1deb8afd40b",
+      "byte": 1606132,
+      "cambiato_il": "2026-12-04T20:42:50Z"
     },
     {
       "nome": "trinciati",
