@@ -1,7 +1,7 @@
 {
   "versione": 1,
   "fonte": "https://www.adm.gov.it/portale/monopoli/tabacchi/prezzi/prezzi_pubblico",
-  "controllato_il": "2026-12-11T05:47:16Z",
+  "controllato_il": "2026-12-11T20:46:18Z",
   "listini": [
     {
       "nome": "altri_tabacchi",
@@ -42,32 +42,42 @@
     {
       "nome": "sigaretti",
       "etichetta": "Sigaretti",
-      "origine": "https://www.adm.gov.it/portale/documents/20182/1106899/2.2-LIST+SIGARETTI.pdf/5effe15a-5155-0da3-bf0b-356abaa63b5e?t=1782454391460",
+      "origine": "https://www.adm.gov.it/portale/documents/20182/1106899/3.2-LIST+SIGARETTI.pdf/5effe15a-5155-0da3-bf0b-356abaa63b5e?t=1796974794301",
       "file": "pdf/sigaretti.pdf",
-      "sha256": "36453519d271c98037eb06557e1e90fda9eef3748be1fc04227a6029c6990354",
-      "byte": 258416,
-      "cambiato_il": "2026-10-13T22:24:05Z"
+      "sha256": "6579223043e5d2db4bf2a9b359572a0c2850a5c67e26d0675578f38cc22140c0",
+      "byte": 258518,
+      "cambiato_il": "2026-12-11T20:46:18Z"
     },
     {
       "nome": "sigari",
       "etichetta": "Sigari",
-      "origine": "https://www.adm.gov.it/portale/documents/20182/1106899/2.2+LIST+SIGARI.pdf/7f9e21b4-cc67-5c11-91af-e62f4a086f2e?t=1796368139237",
+      "origine": "https://www.adm.gov.it/portale/documents/20182/1106899/3.1+LIST+SIGARI.pdf/7f9e21b4-cc67-5c11-91af-e62f4a086f2e?t=1796974727797",
       "file": "pdf/sigari.pdf",
-      "sha256": "c9f323673fcc25fbd5a9754dd53cc73a0fe3938d8767ac9c2a3fa1deb8afd40b",
-      "byte": 1606132,
-      "cambiato_il": "2026-12-04T20:42:50Z"
+      "sha256": "0c705cff8ea41809281539da7305340f0190c268a176ef0b9fb2c05bb410b11d",
+      "byte": 1629240,
+      "cambiato_il": "2026-12-11T20:46:18Z"
     },
     {
       "nome": "trinciati",
       "etichetta": "Trinciati per sigaretta",
-      "origine": "https://www.adm.gov.it/portale/documents/20182/1106899/2-LIST+TRINCIATO-03-11-2026.pdf/3df140a5-7d0b-adb8-d136-3997f8e49aa3?t=1793691644295",
+      "origine": "https://www.adm.gov.it/portale/documents/20182/1106899/3.3+LIST+RYO.pdf/3df140a5-7d0b-adb8-d136-3997f8e49aa3?t=1796974870330",
       "file": "pdf/trinciati.pdf",
-      "sha256": "fa9ac1f31a6a843e863a49a0b3c45f3c5e24511dcfa31909acfe58a0fbb5adf7",
-      "byte": 139985,
-      "cambiato_il": "2026-11-03T12:59:59Z"
+      "sha256": "684ea412e3b59de534b4ad628fc17fc9a0f501f7f48029ba1dcc785fea3338fe",
+      "byte": 140421,
+      "cambiato_il": "2026-12-11T20:46:18Z"
     }
   ],
   "determinazioni": [
+    {
+      "nome": "determinazione_744274",
+      "etichetta": "Variazione prezzi del 09/12/2026 (42 marche)",
+      "origine": "https://www.adm.gov.it/portale/documents/20182/242317381/744274.09-12-2026_DET+PER+PUBB.pdf/5c1e38bc-d98c-280d-15c0-fa6a423cd510?t=1796974570905",
+      "data": "2026-12-09",
+      "file": "determinazioni/744274.pdf",
+      "sha256": "a4382500d45c1282bd63233be8b8b7bcdcf0a0408d48a9baca1136f14f60cf4a",
+      "byte": 333688,
+      "cambiato_il": "2026-12-11T20:46:18Z"
+    },
     {
       "nome": "determinazione_720400",
       "etichetta": "Variazione prezzi del 24/11/2026 (25 marche)",
