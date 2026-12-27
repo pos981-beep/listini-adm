@@ -1,7 +1,7 @@
 {
   "versione": 1,
   "fonte": "https://www.adm.gov.it/portale/monopoli/tabacchi/prezzi/prezzi_pubblico",
-  "controllato_il": "2026-12-26T10:55:35Z",
+  "controllato_il": "2026-12-27T11:06:25Z",
   "listini": [
     {
       "nome": "altri_tabacchi",
@@ -87,16 +87,6 @@
       "sha256": "64901cbaf56e15ec4d2388332889b91acce5dfa7835c2f2ff8a1df7f2a43146e",
       "byte": 297633,
       "cambiato_il": "2026-11-26T13:50:03Z"
-    },
-    {
-      "nome": "determinazione_702631",
-      "etichetta": "Variazione prezzi del 11/11/2026 (50 marche)",
-      "origine": "https://www.adm.gov.it/portale/documents/20182/242317381/DETERMINA_702631.11-11-2026.pdf/ab71a7e5-5dbd-74e1-acaa-d6bcde552fd9?t=1794555222141",
-      "data": "2026-11-11",
-      "file": "determinazioni/702631.pdf",
-      "sha256": "2a81087e996b88b3f8828dd832100575c10715ac3d667b860153a35d29cc98ec",
-      "byte": 273170,
-      "cambiato_il": "2026-11-13T13:08:26Z"
     }
   ]
 }
