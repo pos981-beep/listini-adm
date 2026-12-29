@@ -1,7 +1,7 @@
 {
   "versione": 1,
   "fonte": "https://www.adm.gov.it/portale/monopoli/tabacchi/prezzi/prezzi_pubblico",
-  "controllato_il": "2026-12-28T12:58:27Z",
+  "controllato_il": "2026-12-29T12:24:42Z",
   "listini": [
     {
       "nome": "altri_tabacchi",
@@ -51,11 +51,11 @@
     {
       "nome": "sigari",
       "etichetta": "Sigari",
-      "origine": "https://www.adm.gov.it/portale/documents/20182/1106899/3.1+LIST+SIGARI.pdf/7f9e21b4-cc67-5c11-91af-e62f4a086f2e?t=1796974727797",
+      "origine": "https://www.adm.gov.it/portale/documents/20182/1106899/2.1-LIST+SIGARI-29-12-2026.pdf/7f9e21b4-cc67-5c11-91af-e62f4a086f2e?t=1798528024770",
       "file": "pdf/sigari.pdf",
-      "sha256": "0c705cff8ea41809281539da7305340f0190c268a176ef0b9fb2c05bb410b11d",
-      "byte": 1629240,
-      "cambiato_il": "2026-12-11T20:46:18Z"
+      "sha256": "3493cc743e56048a88250be5e46dcfecbc25f9f2b1f0248da2e991661b786cb0",
+      "byte": 1611934,
+      "cambiato_il": "2026-12-29T12:24:42Z"
     },
     {
       "nome": "trinciati",
